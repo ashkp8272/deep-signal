@@ -1,0 +1,26 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1"]
+[ext_resource type="Script" path="res://cavern.gd" id="2"]
+[ext_resource type="Script" path="res://hud.gd" id="3"]
+[ext_resource type="Script" path="res://menus.gd" id="4"]
+[ext_resource type="Script" path="res://audio.gd" id="5"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Cavern" type="Node2D" parent="."]
+script = ExtResource("2")
+
+[node name="DiveInstruments" type="Node2D" parent="."]
+script = ExtResource("3")
+
+[node name="DiveAudio" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="Menus" type="Control" parent="."]
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+script = ExtResource("4")
